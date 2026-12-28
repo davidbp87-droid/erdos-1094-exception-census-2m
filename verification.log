@@ -1,0 +1,19 @@
+direct comb census n<=400: [(7, 3), (13, 4), (14, 4), (23, 5), (44, 8), (46, 10), (47, 10), (47, 11), (62, 6), (74, 10), (94, 10), (95, 10), (241, 16), (284, 28)]
+Legendre census n<=500 agrees; 14 exceptions confirmed
+negative controls rejected: [(62, 7), (63, 6), (284, 27), (285, 28), (241, 15), (100, 10), (2000000, 999983)]
+PASS
+EXC 7 3
+EXC 13 4
+EXC 14 4
+EXC 23 5
+EXC 44 8
+EXC 46 10
+EXC 47 11
+EXC 47 10
+EXC 62 6
+EXC 74 10
+EXC 94 10
+EXC 95 10
+EXC 241 16
+EXC 284 28
+verify2 pairs=11955193 found=14
